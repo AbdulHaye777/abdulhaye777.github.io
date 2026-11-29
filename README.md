@@ -1,6 +1,6 @@
 # Abdul Haye
-**Mechanical Engineering Student | UET Taxila**  
-*Certified SOLIDWORKS Associate (CSWA) • Assistant Vice Chairperson, ASME UET Taxila*
+**Final-Year Mechanical Engineering Student | UET Taxila**  
+*Robotics & Automation • CSWA Certified & ISO Cat 1+ Vibration Analyst • Aspire Leadership Fellow • Trained at POF, NCNDT, SEIP*
 
 As a Mechanical Engineering student, I am passionate about 3D CAD design, engineering drawing, and industrial automation. I hold a CSWA certification showcasing my proficiency in SOLIDWORKS part modeling and complex assemblies. Currently serving as Assistant Vice Chairperson at ASME UET Taxila, I contribute to technical leadership and event planning while building hands-on experience in Arduino-based embedded systems, circuit design, and robotics.
 
