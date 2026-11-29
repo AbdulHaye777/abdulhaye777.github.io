@@ -1,6 +1,7 @@
 # Abdul Haye
 **Final-Year Mechanical Engineering Student | UET Taxila**  
-*Robotics & Automation • CSWA Certified & ISO Cat 1+ Vibration Analyst • Aspire Leadership Fellow • Trained at POF, NCNDT, SEIP*
+*Robotics & Automation • CSWA Certified & ISO Cat 1+ Vibration Analyst • Aspire Leadership Fellow • Trained at POF, NCNDT, SEIP*  
+📧 [abdulhaye.mech@gmail.com](mailto:abdulhaye.mech@gmail.com) • 📞 [+92 326 1305035](tel:+923261305035)
 
 As a Mechanical Engineering student, I am passionate about 3D CAD design, engineering drawing, and industrial automation. I hold a CSWA certification showcasing my proficiency in SOLIDWORKS part modeling and complex assemblies. Currently serving as Assistant Vice Chairperson at ASME UET Taxila, I contribute to technical leadership and event planning while building hands-on experience in Arduino-based embedded systems, circuit design, and robotics.
 
@@ -23,3 +24,9 @@ As a Mechanical Engineering student, I am passionate about 3D CAD design, engine
 | **4-Blade Marine / Drone Propeller**<br>[Download CAD (.SLDPRT)](assets/propeller/propeller.SLDPRT) | <img src="assets/propeller/propeller.png" width="180"> | Aerodynamic 4-blade rotor modeled using surface lofting, surface trimming, and thickening tools to achieve smooth blade pitch transitions, finished with a circular pattern and hub fillets. |
 | **Ergonomic Panton Chair**<br>[Download CAD (.SLDPRT)](assets/panton_chair/panton_chair.SLDPRT) | <img src="assets/panton_chair/panton_chair.png" width="180"> | Complex organic surface model constructed using 3D guide curves, surface lofts, surface knitting, mirroring, and variable-radius fillets before thickening into a continuous single-piece solid body. |
 | **Twisted Slotted Vase**<br>[Download CAD (.SLDPRT)](assets/Twisted_Slotted_Vase/Twisted_Slotted_Vase.SLDPRT) | <img src="assets/Twisted_Slotted_Vase/Twisted_Slotted_Vase.png" width="180"> | Parametric geometric model combining revolved base profiles, 3D helical guide curves, lofted ribs, and circular patterning to generate a uniform helical lattice structure. |
+
+---
+
+### Contact
+* **Email:** [abdulhaye.mech@gmail.com](mailto:abdulhaye.mech@gmail.com)
+* **Phone / WhatsApp:** [+92 326 1305035](tel:+923261305035)
